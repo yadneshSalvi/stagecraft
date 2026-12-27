@@ -6,7 +6,7 @@ Watch the [2:42 product demo](https://youtu.be/c7SGXH7d6t4) with English caption
 
 For community theatre, student and indie film, and costume hire houses keeping creative decisions, scarce garments and crew instructions together.
 
-[Open STAGECRAFT](https://stagecraft-swart.vercel.app) · [Guided walkthrough](docs/judging.md) · [Evidence & limits](https://stagecraft-swart.vercel.app/evidence)
+[Guided walkthrough](docs/judging.md) · Evidence & limits at `/evidence` in the app
 
 Follow a permitted script through a reviewed breakdown, a visual continuity wall, actor-specific YouCam previews, exact appearance decisions, approved physical-unit allocation, sourcing and frozen crew documents. When the recurring coat becomes unavailable, compare two real alternatives on the actor. Approving a different coat changes what the allocator can choose. Recast that same production and review the replacement performer’s own evidence.
 

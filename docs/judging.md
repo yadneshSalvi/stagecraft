@@ -1,6 +1,6 @@
 # Judge walkthrough
 
-Open [STAGECRAFT](https://stagecraft-swart.vercel.app) and choose **Open example**. Each browser receives a private working copy. Keep the same cookies to return. THE LAST LIGHT is a fictional film; its costume and face-detail images are genuine recorded YouCam outputs over fictional artwork. One Example marker identifies the production; Evidence & limits explains provenance and practical limits.
+The hosted demo is no longer online. [Run STAGECRAFT locally](../README.md#run-locally) and choose **Open example**. Each browser receives a private working copy. Keep the same cookies to return. THE LAST LIGHT is a fictional film; its costume and face-detail images are genuine recorded YouCam outputs over fictional artwork. One Example marker identifies the production; Evidence & limits explains provenance and practical limits.
 
 ## Read the production in looks
 

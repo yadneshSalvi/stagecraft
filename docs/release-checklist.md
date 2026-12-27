@@ -2,7 +2,7 @@
 
 This checklist separates current review-round checks from the preceding deployed release. Synthetic decisions, provider images and software checks do not establish practitioner approval, physical fitting or supplier outcomes.
 
-The canonical application is [stagecraft-swart.vercel.app](https://stagecraft-swart.vercel.app). Current round-three checks appear first; earlier releases retain their original scope and observations.
+The canonical application is now offline. Current round-three checks appear first; earlier releases retain their original scope and observations.
 
 ## Review round three — release checks
 
